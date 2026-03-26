@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RR Global Exports | Admin Login</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <main class="admin-shell">
+    <section class="admin-login-card" id="adminLoginCard">
+      <div class="admin-login-copy">
+        <p class="login-kicker">RR Global Exports</p>
+        <h1>Admin Access</h1>
+        <p class="login-copy">Use your admin email and password to access the private dashboard.</p>
+      </div>
+
+      <form class="login-form admin-form" id="loginForm">
+        <label>
+          <span>Email Address</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="Enter password" required>
+        </label>
+        <button class="login-submit" type="submit">Login Now</button>
+        <p class="login-message" id="loginMessage"></p>
+      </form>
+    </section>
+
+    <section class="admin-dashboard" id="dashboardPanel" hidden>
+      <div class="admin-topbar">
+        <div>
+          <p class="dashboard-kicker">Admin Dashboard</p>
+          <h2 id="dashboardWelcome">Welcome back</h2>
+        </div>
+        <div class="admin-actions">
+          <span class="admin-status" id="loginStatus">Logged in</span>
+          <button class="dashboard-logout" type="button" id="logoutButton">Logout</button>
+        </div>
+      </div>
+
+      <div class="dashboard-stats">
+        <article>
+          <strong>24</strong>
+          <span>Active Enquiries</span>
+        </article>
+        <article>
+          <strong>08</strong>
+          <span>Pending Follow-ups</span>
+        </article>
+        <article>
+          <strong>12</strong>
+          <span>Buyer Leads</span>
+        </article>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="dashboard-card">
+          <p>Account</p>
+          <h4 id="dashboardUserName">RR Global Admin</h4>
+          <span id="dashboardUserEmail">admin@rrglobalexports.com</span>
+        </div>
+        <div class="dashboard-card">
+          <p>Quick Actions</p>
+          <ul>
+            <li>Review latest export enquiries</li>
+            <li>Track supplier communication</li>
+            <li>Prepare shipment documents</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="dashboard-card">
+          <p>Operations</p>
+          <ul>
+            <li>Update product categories</li>
+            <li>Manage customer callbacks</li>
+            <li>Monitor shipment planning</li>
+          </ul>
+        </div>
+        <div class="dashboard-card">
+          <p>Private Page</p>
+          <h4>/admin.html</h4>
+          <span>Share this page only with admin users.</span>
+        </div>
+      </div>
+
+      <div class="customer-list-card">
+        <div class="customer-list-head">
+          <div>
+            <p>Customer Details</p>
+            <h3>Customer dashboard submissions</h3>
+          </div>
+          <button class="customer-refresh" type="button" id="refreshCustomersButton">Refresh</button>
+        </div>
+        <div class="customer-table-wrap">
+          <table class="customer-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Company</th>
+                <th>Country</th>
+                <th>Product</th>
+                <th>Message</th>
+                <th>Created</th>
+              </tr>
+            </thead>
+            <tbody id="customerList">
+              <tr>
+                <td colspan="8" class="customer-list-empty">No customer records yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
